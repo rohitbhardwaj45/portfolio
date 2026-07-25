@@ -2,10 +2,8 @@ var typed = new Typed("#typing", {
 
     strings: [
         "Python Developer",
-        "AI Engineer",
-        "Machine Learning Enthusiast",
+        "AI & Machine Learning Enthusiast",
         "Data Science Learner",
-        "Flask Developer"
     ],
 
     typeSpeed: 60,
